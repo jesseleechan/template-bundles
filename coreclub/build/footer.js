@@ -1,4 +1,4 @@
-/*! Glowup Online | coreclub/footer | v1.0.16
+/*! Glowup Online | coreclub/footer | v1.0.19
  * glowuponline.com
  * Proprietary template enhancement.
  *
